@@ -36,8 +36,8 @@ A powerful, secure, and lightning-fast tool to extract full card details (PAN + 
 
 ```bash
 # Clone the repo
-git clone https://github.com/yourusername/telegram-card-exporter.git
-cd telegram-card-exporter
+git clone https://github.com/threatlabindonesia/Extracktor_BIN.git
+cd threatlabindonesia/
 
 # Install dependencies
 pip install rich openpyxl beautifulsoup4 lxml
@@ -46,13 +46,13 @@ pip install rich openpyxl beautifulsoup4 lxml
 ### 2. Basic Usage
 
 ```bash
-python safe_card_html_exporter.py --folder ./telegram_exports --recursive
+python card_html_exporter_pro.py --folder ./telegram_exports --recursive
 ```
 
 ### 3. Recommended Full Command
 
 ```bash
-python safe_card_html_exporter.py \
+python card_html_exporter_pro.py \
   --folder ./data \
   --recursive \
   --date-from 2026-01-01 \
@@ -103,17 +103,17 @@ python safe_card_html_exporter.py \
 
 **Extract all data:**
 ```bash
-python safe_card_html_exporter.py --folder ./exports --recursive
+python card_html_exporter_pro.py --folder ./exports --recursive
 ```
 
 **Filter by date range:**
 ```bash
-python safe_card_html_exporter.py --folder ./exports --date-from 2025-12-01 --date-to 2026-06-16
+python card_html_exporter_pro.py --folder ./exports --date-from 2025-12-01 --date-to 2026-06-16
 ```
 
 **With BIN filter:**
 ```bash
-python safe_card_html_exporter.py --folder ./exports --binlist mybins.txt --recursive
+python card_html_exporter_pro.py --folder ./exports --binlist mybins.txt --recursive
 ```
 
 ---
