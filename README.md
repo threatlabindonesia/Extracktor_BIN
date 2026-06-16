@@ -26,7 +26,7 @@ A powerful, secure, and lightning-fast tool to extract full card details (PAN + 
 
 ## 📸 Preview
 
-*(Add screenshot here later)*
+<img width="2285" height="488" alt="image" src="https://github.com/user-attachments/assets/11ce6734-959c-47fb-84cb-087a8142f464" />
 
 ---
 
